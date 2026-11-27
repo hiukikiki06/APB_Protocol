@@ -1,0 +1,6 @@
+**/sim/work/
+**/sim/*.wlf
+**/sim/*.dbg
+**/sim/*.log
+**/sim/transcript
+**/sim/modelsim.ini
