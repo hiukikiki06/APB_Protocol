@@ -1,4 +1,3 @@
-# APB_Protocol
 # APB Master/Slave Verification using UVM
 
 A SystemVerilog APB master and memory-mapped slave with a UVM testbench for driving transfers and checking read/write behavior. The project includes reusable sequence helpers, a bus monitor, a reference-model scoreboard, and directed and randomized testcases.
